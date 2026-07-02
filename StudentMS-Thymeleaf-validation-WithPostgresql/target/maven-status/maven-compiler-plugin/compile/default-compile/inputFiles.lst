@@ -1,0 +1,14 @@
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Controller/StudentController.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Controller/StudentWebController.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/GlobalExceptionHandler/GlobalExceptionHandler.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Model/Address.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Model/Student.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Repository/StudentRepository.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Service/StudentService.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/StudentMsca231Application.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Validation/StudentEmail.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Validation/StudentEmailValidator.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/Validation/ValidationGroups.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/dto/AddressRequest.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/dto/StudentRequest.java
+/Users/hudeifajanna-gale/Downloads/java/StudentMSCA231-Thymeleaf-validation-WithPostgresql/src/main/java/shuuriye/studentmsca231/dto/StudentResponse.java
